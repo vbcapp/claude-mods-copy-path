@@ -1,0 +1,7 @@
+{
+  "name": "copy-path",
+  "version": "0.8.0",
+  "description": "「本對話產生之檔案總覽面板」：列出 Claude 在本對話產生的檔案，每個都能一鍵複製路徑（由面板列打開）",
+  "types": "./types/index.d.ts",
+  "license": "MIT"
+}
