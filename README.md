@@ -1,6 +1,6 @@
-# copy-path｜本對話產生之檔案總覽面板
+# claude-mods-copy-path｜本對話產生之檔案總覽面板
 
-Claude Code mod：把 Claude 在這個對話產生或修改的檔案列在旁邊面板，一鍵複製路徑、開啟、在 Finder 顯示。
+Claude mods 系列（個人製作，非 Anthropic 官方）。Claude Code mod：把 Claude 在這個對話產生或修改的檔案列在旁邊面板，一鍵複製路徑、開啟、在 Finder 顯示。
 
 > 下面的圖是用示範資料畫的**示意圖**，不是實機截圖，實際外觀依你的版本而異。
 
@@ -21,7 +21,7 @@ Write／Edit／傳給你的檔案，以及用指令寫出的檔案都會記下�
 需求：macOS、支援 mod 的 Claude Code（在 2.1.354 驗證）。
 
 ```bash
-git clone https://github.com/vbcapp/copy-path ~/.claude/mods/copy-path
+git clone https://github.com/vbcapp/claude-mods-copy-path ~/.claude/mods/copy-path
 ```
 
 ```bash
